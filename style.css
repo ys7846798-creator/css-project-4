@@ -1,0 +1,93 @@
+body
+{
+margin:0;
+font-family: Arial;
+background:#f2f2f2;
+}
+
+
+header
+{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+
+.banner
+{
+background:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbD2NpnR7QXbVLna_u3lypalvsLCMZ1WCJRQ&s") no-repeat center;
+background-size:cover;
+height:300px;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+
+.banner-text
+{
+text-align:center;
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+
+.banner button
+{
+background:orange;
+border:none;
+padding:10px 20px;
+color:white;
+cursor:pointer;
+}
+
+
+.cars
+{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:20px;
+}
+
+
+.card
+{
+background:white;
+width:250px;
+margin:15px;
+padding:10px;
+text-align:center;
+box-shadow:0px 0px 10px grey;
+}
+
+
+.card img
+{
+width:100%;
+height:150px;
+}
+
+
+.card button
+{
+background:black;
+color:white;
+border:none;
+padding:8px 15px;
+cursor:pointer;
+}
+
+
+footer
+{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
